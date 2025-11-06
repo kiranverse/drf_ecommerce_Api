@@ -1,0 +1,118 @@
+GET http://localhost:8000/api/products/ HTTP/1.1
+
+
+###
+GET http://localhost:8000/api/products/2/ HTTP/1.1
+
+###
+PUT http://localhost:8000/api/products/2/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxOTA1NzU3LCJpYXQiOjE3NjE5MDU0NTcsImp0aSI6IjhhNDliM2MzZjNmMTRiOWJiMDgwYThmNzc2ZGQ1NzIzIiwidXNlcl9pZCI6IjEifQ.6pM4KPd61X8u3l8SDdv9yHJ-WcdD28-SMFvpGHLlEFo
+
+{
+    "name": "Sony Television",
+    "description": "An amzing new TV.",
+    "stock": 15,
+    "price": "500.99"
+}
+
+###
+DELETE  http://localhost:8000/api/products/1/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxOTAwODY1LCJpYXQiOjE3NjE5MDA1NjUsImp0aSI6IjliNWFiZWE4NzEwMzQxZDRhYTc3OTgxNDMzNzVkMGFmIiwidXNlcl9pZCI6IjIifQ.dkuRMInt0Kt0EnFuykSC8Zy9oshNzkYt4TOwAnbCOPM
+
+
+###
+POST http://localhost:8000/api/products/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYxOTAwODY1LCJpYXQiOjE3NjE5MDA1NjUsImp0aSI6IjliNWFiZWE4NzEwMzQxZDRhYTc3OTgxNDMzNzVkMGFmIiwidXNlcl9pZCI6IjIifQ.dkuRMInt0Kt0EnFuykSC8Zy9oshNzkYt4TOwAnbCOPM
+
+{
+    "name": "Sony Television",
+    "description": "An amzing new TV.",
+    "stock": 15,
+    "price": "500.99"
+}
+
+###
+POST http://localhost:8000/api/token/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "test"
+}
+
+    # "username": "kiran",
+    # "password": "Kiran@123"
+    # "username": "admin",
+    # "password": "test"
+
+###
+POST http://localhost:8000/api/token/refresh/ HTTP/1.1
+Content-Type: application/json
+
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2MTk4OTU2MCwiaWF0IjoxNzYxOTAzMTYwLCJqdGkiOiJhNTY4NTlmOWMxZTA0N2VjYmRkNDI0NjNlOWY1Njg4ZiIsInVzZXJfaWQiOiIyIn0.yZ6INrxFWQfQga-r0fDFAgEJg6QqrqV_EKxj9k7FmMg"
+}
+
+###
+GET http://localhost:8000/api/user-orders/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMjQ4OTkwLCJpYXQiOjE3NjIyNDg2OTAsImp0aSI6ImI1YTYyZGRlNmI4NjQ1OTA4MWY4OWEwMjBjOTJhYzcwIiwidXNlcl9pZCI6IjIifQ.e_ilzrOCR6DpW-Rsl5lv9q00tEEtwDge38IWcm8v_Gs
+
+###
+GET http://localhost:8000/api/orders/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMjU0ODA4LCJpYXQiOjE3NjIyNTEyMDgsImp0aSI6IjdmMDI5YmE4NmIxODRiMWY5ODE0N2FkMDdhNDAzNTI0IiwidXNlcl9pZCI6IjIifQ.fb79-GPbBaJlKlKS1RB3wGQdilKqFIGpsEtMXpv_vlo
+
+
+
+###
+GET http://localhost:8000/api/orders/e8eb9221-4436-427b-8fde-efd5ad2069ec HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMjU0ODA4LCJpYXQiOjE3NjIyNTEyMDgsImp0aSI6IjdmMDI5YmE4NmIxODRiMWY5ODE0N2FkMDdhNDAzNTI0IiwidXNlcl9pZCI6IjIifQ.fb79-GPbBaJlKlKS1RB3wGQdilKqFIGpsEtMXpv_vlo
+
+
+
+###
+POST http://localhost:8000/api/orders/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMjgzMzk3LCJpYXQiOjE3NjIyNzk3OTcsImp0aSI6ImNjNzVmZTk3NWEyNDQ4MWZiN2ZmYzk3ZmQ2YWRkZjUzIiwidXNlcl9pZCI6IjEifQ.HJA22cxuqJqImUjD1piNR3M3vJESLV0_ja3OngOC5sM
+
+
+{
+    "status": "Pending",
+    "items": [
+        {
+            "product":2,
+            "quantity":2
+        },
+        {
+            "product":3,
+            "quantity":1
+        }
+    ]
+}
+
+
+###
+PUT http://localhost:8000/api/orders/e8eb9221-4436-427b-8fde-efd5ad2069ec/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMTg2ODQyLCJpYXQiOjE3NjIxODY1NDIsImp0aSI6Ijc4YmYzNzI1NGI3NTQ1NWNhMTNmYzVkYzI5Yjk3MTYwIiwidXNlcl9pZCI6IjIifQ.SdYlMtjdTs3Hs7mAc0Xd0lnom5hLxn5J3B3ZRs9FDPo
+
+{
+    "status": "Pending",
+    "items": [
+        {
+            "product":2,
+            "quantity":3
+        },
+        {
+            "product":3,
+            "quantity":9
+        }
+    ]
+}
+
+###
+DELETE http://localhost:8000/api/orders/e8eb9221-4436-427b-8fde-efd5ad2069ec/ HTTP/1.1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMTg2ODQyLCJpYXQiOjE3NjIxODY1NDIsImp0aSI6Ijc4YmYzNzI1NGI3NTQ1NWNhMTNmYzVkYzI5Yjk3MTYwIiwidXNlcl9pZCI6IjIifQ.SdYlMtjdTs3Hs7mAc0Xd0lnom5hLxn5J3B3ZRs9FDPo
+
+
